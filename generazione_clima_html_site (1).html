@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generación Clima</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+      background: #0f172a;
+      color: white;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: url('https://images.unsplash.com/photo-1508780709619-79562169bc64') center/cover;
+      padding: 100px 20px;
+      text-align: center;
+      animation: fadeIn 2s ease;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3em;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: rgba(2,6,23,0.9);
+      padding: 10px;
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(10px);
+    }
+
+    nav a {
+      color: #22c55e;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: white;
+      transform: scale(1.1);
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 900px;
+      margin: auto;
+      opacity: 0;
+      transform: translateY(50px);
+      transition: all 1s ease;
+    }
+
+    section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    h2 {
+      color: #22c55e;
+    }
+
+    .card {
+      background: #020617;
+      padding: 20px;
+      border-radius: 15px;
+      margin: 20px 0;
+      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.02);
+    }
+
+    .image {
+      width: 100%;
+      border-radius: 15px;
+      margin: 20px 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      margin-top: 40px;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(-30px);} 
+      to {opacity: 1; transform: translateY(0);} 
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🌍 Generación Clima</h1>
+  <p>El futuro es nuestro</p>
+</header>
+
+<nav>
+  <a href="#home">Inicio</a>
+  <a href="#crisis">Crisis</a>
+  <a href="#problemas">Problemas</a>
+  <a href="#soluciones">Soluciones</a>
+  <a href="#acciones">Actúa</a>
+</nav>
+
+<section id="home">
+  <h2>Bienvenido</h2>
+  <img class="image" src="https://images.unsplash.com/photo-1497436072909-60f360e1d4b1">
+  <p>Vivimos en un momento decisivo para el planeta. Este blog nace para informar e inspirar a nuestra generación a actuar contra la crisis climática.</p>
+</section>
+
+<section id="crisis">
+  <h2>¿Qué es la crisis climática?</h2>
+  <img class="image" src="https://images.unsplash.com/photo-1569163139394-de44cb5894c3">
+  <div class="card">
+    <p>La crisis climática es el aumento de la temperatura global causado por actividades humanas como los combustibles fósiles, la deforestación y la industria.</p>
+    <p>Según el IPCC, la temperatura global ha aumentado aproximadamente 1,1°C.</p>
+  </div>
+</section>
+
+<section id="problemas">
+  <h2>¿Por qué es urgente?</h2>
+  <img class="image" src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29">
+  <div class="card">
+    <ul>
+      <li>🔥 Olas de calor</li>
+      <li>🌊 Aumento del nivel del mar</li>
+      <li>🌪️ Eventos extremos</li>
+      <li>🐾 Pérdida de biodiversidad</li>
+    </ul>
+  </div>
+</section>
+
+<section id="soluciones">
+  <h2>Soluciones</h2>
+  <img class="image" src="https://images.unsplash.com/photo-1509395176047-4a66953fd231">
+  <div class="card">
+    <h3>Energías renovables</h3>
+    <p>Solar, eólica e hidroeléctrica</p>
+  </div>
+  <div class="card">
+    <h3>Movilidad sostenible</h3>
+    <p>Coches eléctricos, bicicletas y transporte público</p>
+  </div>
+  <div class="card">
+    <h3>Economía circular</h3>
+    <p>Reducir, reutilizar y reciclar</p>
+  </div>
+</section>
+
+<section id="acciones">
+  <h2>¿Qué puedes hacer?</h2>
+  <img class="image" src="https://images.unsplash.com/photo-1492724441997-5dc865305da7">
+  <div class="card">
+    <ul>
+      <li>♻️ Reciclar</li>
+      <li>🚿 Ahorrar agua</li>
+      <li>🛍️ Consumir mejor</li>
+      <li>🚶 Moverse de forma sostenible</li>
+    </ul>
+  </div>
+</section>
+
+<section id="andalucia">
+  <h2>📍 Andalucía hoy: datos reales</h2>
+  <img class="image" src="https://images.unsplash.com/photo-1598514982841-3e5c0d57c7b4">
+
+  <div class="card">
+    <h3>🌡️ Temperaturas extremas</h3>
+    <p>
+      Andalucía es una de las regiones más afectadas por el cambio climático en Europa.
+      En los últimos años se han registrado temperaturas de hasta <b>45°C</b> en zonas como Sevilla y Córdoba.
+    </p>
+    <p>
+      Durante las olas de calor, los valores han sido hasta <b>8-10°C superiores a la media</b>.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>🔥 Olas de calor récord</h3>
+    <p>
+      Los veranos recientes han sido de los más calurosos jamás registrados en España, con múltiples olas de calor y alertas extremas.
+    </p>
+    <p>
+      En Andalucía se superan los <b>40°C de forma frecuente</b>, con noches tropicales incluso por encima de 30°C.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>🌧️ Sequía y lluvias extremas</h3>
+    <p>
+      Andalucía alterna periodos de fuerte sequía con lluvias intensas.
+      En algunos episodios se han registrado más de <b>100 mm de lluvia</b> en pocas horas.
+    </p>
+    <p>
+      Este desequilibrio aumenta el riesgo de inundaciones y escasez de agua.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>🌍 Impacto ambiental</h3>
+    <ul>
+      <li>🔥 Mayor riesgo de incendios forestales</li>
+      <li>💧 Escasez de agua</li>
+      <li>🌿 Daños a la agricultura</li>
+      <li>🏙️ Aumento del calor en ciudades</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <p>Fuentes: IPCC, NASA, ONU, IEA</p>
+</footer>
+
+<script>
+  const sections = document.querySelectorAll("section");
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+      }
+    });
+  });
+
+  sections.forEach(section => {
+    observer.observe(section);
+  });
+</script>
+
+</body>
+</html>
